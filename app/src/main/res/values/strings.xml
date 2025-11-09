@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="item1">standard</string>
+    <string name="item2">scientifique</string>
+    <string name="item3">covertisseur</string>
+    <string name="item4">devise</string>
+    <string name="item5">temperature</string>
+    <string name="calculatrice">calculatrice</string>
+</resources>
